@@ -7,7 +7,7 @@
   },
   "stock::https://dropstore.com.au/products/30th-celebration-ditto-premium-collection-pokemon-tcg": {
     "name": "Drop Store - 30th Celebration Ditto Premium Collection",
-    "status": "IN_STOCK",
+    "status": "OUT_OF_STOCK",
     "type": "stock_watch"
   },
   "stock::https://dropstore.com.au/products/30th-celebration-pikachu-ex-day-ultra-premium-collection-pokemon-tcg": {
@@ -17,7 +17,7 @@
   },
   "stock::https://grailborne.com.au/products/pokemon-tcg-30th-celebration-elite-trainer-box": {
     "name": "Grailborne - 30th Celebration Elite Trainer Box",
-    "status": "IN_STOCK",
+    "status": "OUT_OF_STOCK",
     "type": "stock_watch"
   },
   "stock::https://grailborne.com.au/products/pokemon-tcg-30th-celebration-ex-box-assorted": {
